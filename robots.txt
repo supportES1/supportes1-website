@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://supportes1.github.io/supportes1-website/sitemap.xml
